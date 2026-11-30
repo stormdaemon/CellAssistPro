@@ -12,6 +12,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { CANONICAL_DESCRIPTION, CTA, SITE } from "@/lib/site-data";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("charente");
 
@@ -95,6 +96,7 @@ export default function AssistanteAdministrativeCharentePage() {
             {CTA.secondary} <ArrowRight aria-hidden="true" />
           </Link>
         </div>
+        <ContactDirect />
       </PageHero>
 
       <section className="section section--white" aria-labelledby="communes-title">
@@ -435,6 +437,7 @@ export default function AssistanteAdministrativeCharentePage() {
           <a className="button button--gold" href={SITE.calendlyUrl}>
             {CTA.primary}
           </a>
+          <ContactDirect emplacement="fin-de-page" />
           <p className="final-cta__note">
             Vous préférez mesurer avant d’en parler&nbsp;? <Link href="/diagnostic">{CTA.secondary}</Link>
           </p>

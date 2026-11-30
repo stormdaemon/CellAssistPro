@@ -15,6 +15,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { CTA, delegableTasks, homeResults, SITE, testimonials } from "@/lib/site-data";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("assistance");
 
@@ -160,6 +161,7 @@ export default function AssistanceAdministrativePage() {
             {CTA.secondary}
           </Link>
         </div>
+        <ContactDirect />
       </PageHero>
 
       <section className="section section--white">
@@ -367,6 +369,7 @@ export default function AssistanceAdministrativePage() {
           <a className="button button--gold" href={SITE.calendlyUrl}>
             {CTA.primary}
           </a>
+          <ContactDirect emplacement="fin-de-page" />
           <p aria-hidden="true" className="final-cta__invite">
             Le tampon est à vous&nbsp;: cliquez n’importe où.
           </p>

@@ -25,9 +25,10 @@ export default function ContactPage() {
             </h1>
             <div className="page-hero__text">
               <p>
-                Pour contacter CelAssistPro, trois moyens existent. Le plus simple&nbsp;: réserver directement
-                un entretien gratuit de 15&nbsp;minutes avec Céline Bardan dans son agenda en ligne, sans
-                formulaire ni engagement.
+                Pour contacter CelAssistPro, plusieurs moyens existent. Le plus direct&nbsp;: appeler
+                Céline Bardan au <a data-contact="appel" data-emplacement="contact" href={SITE.phoneHref}>{SITE.phone}</a>.
+                Vous pouvez aussi réserver un entretien gratuit de 15&nbsp;minutes dans son agenda en ligne,
+                sans formulaire ni engagement.
               </p>
               <p>
                 Vous pouvez aussi remplir le formulaire de contact ou écrire à{" "}
@@ -70,7 +71,14 @@ export default function ContactPage() {
                 Champagne-Vigny (16250), Charente
               </li>
               <li>
-                <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+                <a data-contact="appel" data-emplacement="contact" href={SITE.phoneHref}>
+                  {SITE.phone}
+                </a>
+              </li>
+              <li>
+                <a data-contact="email" data-emplacement="contact" href={`mailto:${SITE.email}`}>
+                  {SITE.email}
+                </a>
               </li>
               <li>Zone&nbsp;: sur place en Charente, à distance partout en France</li>
               <li>

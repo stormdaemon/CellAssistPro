@@ -13,6 +13,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { CTA, SITE } from "@/lib/site-data";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("secretaire");
 
@@ -164,6 +165,7 @@ export default function SecretaireIndependantePage() {
             {CTA.secondary}
           </Link>
         </div>
+        <ContactDirect />
       </PageHero>
 
       <section className="section section--white" aria-labelledby="what-title">
@@ -371,6 +373,7 @@ export default function SecretaireIndependantePage() {
           <a className="button button--gold" href={SITE.calendlyUrl}>
             {CTA.primary}
           </a>
+          <ContactDirect emplacement="fin-de-page" />
           <p aria-hidden="true" className="final-cta__invite">
             Le tampon est à vous&nbsp;: cliquez n’importe où.
           </p>

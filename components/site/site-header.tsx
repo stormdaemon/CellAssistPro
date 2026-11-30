@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Mail, Menu, Phone, X } from "lucide-react";
 import { BrandLogo } from "@/components/site/brand-logo";
+import { LienAppel, LienEmail, MAILTO } from "@/components/site/contact-direct";
 import { chemiseDe, CTA, NAVIGATION, SITE } from "@/lib/site-data";
 import { fr } from "@/lib/typo";
 
@@ -129,6 +130,16 @@ export function SiteHeader() {
           })}
         </nav>
 
+        <div className="site-header__direct">
+          <LienAppel className="site-header__joindre site-header__joindre--appel" emplacement="entete">
+            <span className="site-header__numero">{SITE.phone}</span>
+            <span className="sr-only">Appeler Céline au {SITE.phone}</span>
+          </LienAppel>
+          <LienEmail className="site-header__joindre" emplacement="entete">
+            <span className="sr-only">Écrire à Céline : {SITE.email}</span>
+          </LienEmail>
+        </div>
+
         <a className="button button--gold site-header__cta" href={SITE.calendlyUrl}>
           {CTA.primaryShort}
         </a>
@@ -183,6 +194,30 @@ export function SiteHeader() {
             >
               {CTA.primaryShort}
             </a>
+            <div className="mobile-nav__direct">
+              <a
+                className="button button--outline"
+                data-contact="appel"
+                data-emplacement="menu"
+                href={SITE.phoneHref}
+                onClick={closeAll}
+                tabIndex={isOpen ? 0 : -1}
+              >
+                <Phone aria-hidden="true" />
+                Appeler Céline · {SITE.phone}
+              </a>
+              <a
+                className="button button--outline"
+                data-contact="email"
+                data-emplacement="menu"
+                href={MAILTO}
+                onClick={closeAll}
+                tabIndex={isOpen ? 0 : -1}
+              >
+                <Mail aria-hidden="true" />
+                Écrire à Céline
+              </a>
+            </div>
           </nav>
         </div>
       </div>

@@ -80,7 +80,6 @@ il faut aussi l'ajouter dans `public/__forms.html`.
 
 ## Variables d'environnement (optionnelles)
 
-- `NEXT_PUBLIC_CONTACT_EMAIL` — email de contact (défaut : contact@celassistpro.fr)
 - `NEXT_PUBLIC_GOOGLE_BUSINESS_URL` — URL de la fiche Google Business
 - `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` — active Plausible Analytics (ex. `celassistpro.fr`) ;
   nécessite un compte Plausible, la CSP autorise déjà `plausible.io`

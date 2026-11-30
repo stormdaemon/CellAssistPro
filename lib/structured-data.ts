@@ -80,6 +80,7 @@ export function siteGraphJsonLd() {
         description: CANONICAL_DESCRIPTION,
         url: `${SITE.baseUrl}/`,
         email: SITE.email,
+        telephone: SITE.phoneHref.replace("tel:", ""),
         logo: {
           "@type": "ImageObject",
           "@id": `${SITE.baseUrl}/#logo`,
@@ -113,6 +114,7 @@ export function siteGraphJsonLd() {
           "@type": "ContactPoint",
           contactType: "customer service",
           email: SITE.email,
+          telephone: SITE.phoneHref.replace("tel:", ""),
           url: `${SITE.baseUrl}/contact`,
           availableLanguage: "fr",
           areaServed: "FR",

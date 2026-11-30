@@ -33,6 +33,7 @@ import {
   SITE,
 } from "@/lib/site-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("home");
 
@@ -109,6 +110,7 @@ export default function HomePage() {
         <p className="home-hero__note">
           <Lock aria-hidden="true" /> Les deux sont gratuits et sans engagement.
         </p>
+        <ContactDirect />
         <ul className="hero-proof">
           {heroProofs.map((proof) => (
             <li key={proof.text}>
@@ -298,6 +300,7 @@ export default function HomePage() {
             <a className="button button--gold" href={SITE.calendlyUrl}>
               {CTA.primary}
             </a>
+            <ContactDirect />
           </div>
         </div>
       </section>
@@ -432,6 +435,7 @@ export default function HomePage() {
           <a className="button button--gold" href={SITE.calendlyUrl}>
             {CTA.primary}
           </a>
+          <ContactDirect emplacement="fin-de-page" />
           <p aria-hidden="true" className="final-cta__invite">
             Le tampon est à vous&nbsp;: cliquez n’importe où.
           </p>

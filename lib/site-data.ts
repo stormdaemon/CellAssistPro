@@ -16,7 +16,10 @@ export const SITE = {
     region: "Nouvelle-Aquitaine",
   },
   baseUrl: "https://celassistpro.fr",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "contact@celassistpro.fr",
+  email: "celassistpro@gmail.com",
+  /** Ligne directe de Céline, affichée telle quelle (espaces insécables) et composée au format international. */
+  phone: "07 67 27 63 36",
+  phoneHref: "tel:+33767276336",
   calendlyUrl: "https://calendly.com/celassistpro/15min",
   googleBusinessUrl:
     process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL ??

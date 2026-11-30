@@ -4709,3 +4709,112 @@ main > article.blog-article + section {
 }
 
 /* FIN DE FEUILLE */
+
+/* --------------------------------------------------------------------------
+   Joindre Céline : son numéro et son courriel à portée de main, sur chaque page
+   -------------------------------------------------------------------------- */
+
+.contact-direct { flex-basis: 100%; display: grid; gap: 0.45rem; margin-top: 1rem; }
+.contact-direct__intro { font-family: var(--font-main), cursive; font-size: 0.92rem; line-height: 1.9; }
+.contact-direct__liens { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.contact-direct__lien { min-height: 2.9em; padding: 0.5em 1em; font-size: 0.9rem; }
+.contact-direct__lien > span { display: grid; text-align: left; line-height: 1.25; }
+.contact-direct__lien small { font-size: 0.78rem; font-weight: 500; color: var(--encre-douce); }
+.final-cta .contact-direct,
+.center-action .contact-direct { justify-items: center; margin-top: 0; }
+.final-cta .contact-direct__liens,
+.center-action .contact-direct__liens { justify-content: center; }
+.center-action .contact-direct { margin-top: 1rem; }
+.article-aside .contact-direct { margin-top: 0; }
+.article-aside .contact-direct__liens { flex-direction: column; }
+.article-aside .contact-direct__lien { justify-content: flex-start; font-size: 0.84rem; }
+.article-aside .contact-direct__lien small { overflow-wrap: anywhere; }
+
+/* En-tête : le téléphone et l'enveloppe, juste avant le rendez-vous */
+.site-header__direct { align-self: center; display: flex; gap: 0.4rem; flex: none; }
+.site-header__joindre {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  height: 42px;
+  min-width: 42px;
+  padding-inline: 0.75rem;
+  border-radius: 7px;
+  background: var(--papier-ombre);
+  color: var(--encre);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 0.2s, transform 0.35s var(--ressort);
+}
+.site-header__joindre:hover { background: var(--c, var(--or)); transform: rotate(-3deg); }
+.site-header__joindre svg { width: 1.1em; height: 1.1em; flex: none; }
+@media (max-width: 1440px) and (min-width: 1181px), (max-width: 620px) {
+  .site-header__numero { display: none; }
+  .site-header__joindre { width: 42px; padding-inline: 0; }
+}
+
+#mobile-menu .mobile-nav__direct { display: grid; gap: 0.6rem; margin: 0.8rem 1.3rem 0; }
+#mobile-menu .mobile-nav__direct .button { margin: 0; }
+
+/* Deux onglets qui dépassent du bord droit ; sur téléphone, une barre sous le pouce. */
+.contact-dock {
+  position: fixed;
+  right: 0;
+  bottom: 1.4rem;
+  z-index: 80;
+  display: grid;
+  gap: 0.4rem;
+  justify-items: end;
+}
+.contact-dock__lien {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.7rem 1rem 0.7rem 0.9rem;
+  border-radius: 10px 0 0 10px;
+  background-color: var(--papier);
+  background-image: var(--grain);
+  color: var(--encre);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  box-shadow: var(--ombre-feuille);
+  transition: transform 0.35s var(--ressort), box-shadow 0.25s;
+}
+.contact-dock__lien--appel { background-color: var(--or); }
+.contact-dock__lien:hover { transform: translateX(-6px); box-shadow: var(--ombre-souleve); }
+.contact-dock__lien svg { width: 1.15em; height: 1.15em; flex: none; }
+.contact-dock__detail { font-weight: 500; }
+
+@media (max-width: 760px) {
+  body { padding-bottom: calc(58px + env(safe-area-inset-bottom)); }
+  .contact-dock {
+    left: 0;
+    bottom: 0;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    background: var(--papier);
+    box-shadow: 0 -1px 0 var(--filet), 0 -8px 20px rgba(36, 19, 92, 0.1);
+  }
+  .contact-dock__lien {
+    justify-content: center;
+    width: 100%;
+    min-height: 58px;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 0.95rem;
+  }
+  .contact-dock__lien:hover { transform: none; box-shadow: none; }
+  .contact-dock__lien--email .contact-dock__detail { display: none; }
+}
+@media (max-width: 380px) {
+  .contact-dock__detail { display: none; }
+}
+
+@media print {
+  .contact-dock,
+  .site-header__direct { display: none; }
+}

@@ -12,6 +12,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { btpTrades, btpWorkflow, CTA, SITE, testimonials } from "@/lib/site-data";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("btp");
 
@@ -83,6 +84,7 @@ export default function AssistanteAdministrativeBtpPage() {
             {CTA.secondary} <ArrowRight aria-hidden="true" />
           </Link>
         </div>
+        <ContactDirect />
       </PageHero>
 
       <section className="section section--white">
@@ -353,6 +355,7 @@ export default function AssistanteAdministrativeBtpPage() {
           <a className="button button--gold" href={SITE.calendlyUrl}>
             {CTA.primary}
           </a>
+          <ContactDirect emplacement="fin-de-page" />
           <p className="final-cta__note">
             Vous préférez mesurer avant d’en parler&nbsp;?{" "}
             <Link href="/diagnostic">{CTA.secondary}</Link>

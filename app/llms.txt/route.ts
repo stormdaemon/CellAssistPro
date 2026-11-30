@@ -33,7 +33,7 @@ export function GET() {
 ## Contact
 
 - [Réserver un diagnostic gratuit de 15 minutes](${SITE.calendlyUrl}): rendez-vous en ligne avec ${SITE.founder}, sans engagement.
-- [Formulaire de contact](${SITE.baseUrl}/contact): réponse sous 24 h ouvrées ; courriel ${SITE.email}.
+- [Formulaire de contact](${SITE.baseUrl}/contact): réponse sous 24 h ouvrées ; courriel ${SITE.email} ; téléphone ${SITE.phoneHref.replace("tel:", "")}.
 - [Fiche Google](${SITE.googleBusinessUrl}): ${SITE.name}, ${SITE.address.town}, Charente.
 
 ## Pages principales

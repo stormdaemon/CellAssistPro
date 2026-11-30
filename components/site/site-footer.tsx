@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Camera, Mail, MapPin, MessageCircle, Network } from "lucide-react";
+import { Camera, MapPin, MessageCircle, Network } from "lucide-react";
+import { LienAppel, LienEmail } from "@/components/site/contact-direct";
 import { Tampon } from "@/components/papeterie/objets";
 import { CTA, FOOTER_NAVIGATION, SITE } from "@/lib/site-data";
 import { fr } from "@/lib/typo";
@@ -61,11 +62,9 @@ export function SiteFooter() {
           </nav>
 
           <div className="site-footer__coordonnees">
-            <p className="site-footer__title">Écrire ou suivre</p>
-            <a href={`mailto:${SITE.email}`} className="site-footer__contact">
-              <Mail aria-hidden="true" />
-              {SITE.email}
-            </a>
+            <p className="site-footer__title">Appeler, écrire ou suivre</p>
+            <LienAppel className="site-footer__contact" emplacement="pied" />
+            <LienEmail className="site-footer__contact" emplacement="pied" />
             <a href={SITE.googleBusinessUrl} className="site-footer__contact">
               <MapPin aria-hidden="true" />
               Voir la fiche Google

@@ -8,6 +8,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { CTA, SITE, values } from "@/lib/site-data";
 import { breadcrumbJsonLd, profilePageJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("about");
 
@@ -187,6 +188,7 @@ export default function AboutPage() {
             <a className="button button--gold" href={SITE.calendlyUrl}>
               {CTA.primary}
             </a>
+            <ContactDirect />
           </div>
         </div>
       </section>

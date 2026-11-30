@@ -18,6 +18,7 @@ import { commercialLinksFor } from "@/lib/blog/commercial-links";
 import { CTA, SITE } from "@/lib/site-data";
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 type BlogArticlePageProps = {
   params: Promise<{
@@ -184,6 +185,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
             <a className="button button--gold" href={SITE.calendlyUrl}>
               {CTA.primary}
             </a>
+            <ContactDirect />
           </aside>
 
           <div className="article-body" data-defile="traverse">

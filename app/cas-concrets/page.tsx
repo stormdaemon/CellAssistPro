@@ -10,6 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { caseStudies, CTA, SITE, testimonials } from "@/lib/site-data";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 import { fr } from "@/lib/typo";
+import { ContactDirect } from "@/components/site/contact-direct";
 
 export const metadata: Metadata = pageMetadata("cases");
 
@@ -72,6 +73,7 @@ export default function CasesPage() {
             <a className="button button--gold" href={SITE.calendlyUrl}>
               {CTA.primary}
             </a>
+            <ContactDirect />
           </div>
         </div>
       </section>
