@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Tampon } from "@/components/papeterie/objets";
+import { signalerRendezVous } from "@/components/site/consentement";
 import { lireParcours } from "@/components/site/parcours";
 import { CTA, SITE } from "@/lib/site-data";
 
@@ -57,6 +58,7 @@ export function AgendaCalendly() {
 
       if (event.data?.event === "calendly.event_scheduled") {
         setReserve(true);
+        signalerRendezVous();
       }
 
       // L'étape suivante repart du haut du cadre : on y remonte s'il a filé sous l'en-tête pendant qu'on parcourait les heures.

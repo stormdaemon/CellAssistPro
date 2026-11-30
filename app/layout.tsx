@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Besley, Courier_Prime, Libre_Franklin, Playwrite_FR_Moderne } from "next/font/google";
 import "./globals.css";
 import { ContactDock } from "@/components/site/contact-direct";
+import { Consentement, TAG_MANAGER_HEAD } from "@/components/site/consentement";
 import { JsonLd } from "@/components/site/json-ld";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
@@ -85,10 +86,22 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" data-scroll-behavior="smooth">
+    <html lang="fr" data-scroll-behavior="smooth" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: TAG_MANAGER_HEAD }} />
+      </head>
       <body
         className={`${franklin.variable} ${besley.variable} ${courier.variable} ${cursive.variable}`}
       >
+        <noscript>
+          <iframe
+            height="0"
+            src={`https://www.googletagmanager.com/ns.html?id=${SITE.gtm}`}
+            style={{ display: "none", visibility: "hidden" }}
+            title="Google Tag Manager"
+            width="0"
+          />
+        </noscript>
         {plausibleDomain ? (
           <script
             defer
@@ -138,6 +151,7 @@ export default function RootLayout({
         <div id="contenu">{children}</div>
         <SiteFooter />
         <ContactDock />
+        <Consentement />
       </body>
     </html>
   );

@@ -21,6 +21,8 @@ export const SITE = {
   phone: "07 67 27 63 36",
   phoneHref: "tel:+33767276336",
   calendlyUrl: "https://calendly.com/celassistpro/15min",
+  /** Conteneur Google Tag Manager (campagnes Google Ads, réglées par Alexis Chesne). */
+  gtm: "GTM-5M3C874Q",
   googleBusinessUrl:
     process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL ??
     "https://maps.app.goo.gl/31UW2GBGLZLqhagu6",

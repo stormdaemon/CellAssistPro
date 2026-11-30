@@ -64,11 +64,15 @@ export default function PrivacyPage() {
           <p>
             <strong>Calendly</strong>&nbsp;: prise de rendez-vous, agenda intégré à la page contact et liens de réservation.
           </p>
+          <p>
+            <strong>Google Ireland Limited</strong>&nbsp;: mesure des campagnes Google Ads (Google Tag Manager, Google
+            Ads, Google Analytics), seulement avec votre accord pour les cookies.
+          </p>
           <p>Les accès aux données sont limités aux personnes habilitées.</p>
 
           <h2>Transferts hors de l’Union européenne</h2>
           <p>
-            Certains prestataires, dont Netlify, Inc., établie aux États-Unis, peuvent traiter des données hors de
+            Certains prestataires, dont Netlify, Inc. et Google LLC, établis aux États-Unis, peuvent traiter des données hors de
             l’Union européenne. Ces transferts sont encadrés par les garanties prévues par le RGPD&nbsp;; le détail figure
             dans les politiques de confidentialité des éditeurs.
           </p>
@@ -88,15 +92,38 @@ export default function PrivacyPage() {
             la CNIL, sur <a href="https://www.cnil.fr">cnil.fr</a>.
           </p>
 
-          <h2>Cookies et mesure d’audience</h2>
+          <h2 id="cookies">Cookies et mesure d’audience</h2>
           <p>
-            À ce jour, le site n’utilise pas d’outil de mesure d’audience ni de cookies publicitaires. La page contact
-            intègre l’agenda Calendly&nbsp;: lorsque vous l’utilisez, Calendly peut déposer ses propres cookies, soumis à sa
-            politique de confidentialité.
+            Le site diffuse des annonces Google Ads. Pour savoir quelles annonces amènent des appels, des messages et
+            des rendez-vous, il utilise Google Tag Manager, Google Ads et Google Analytics, fournis par Google Ireland
+            Limited. Ces outils ne déposent de cookie qu’avec votre accord, donné dans le bandeau affiché à votre
+            première visite.
+          </p>
+          <ul>
+            <li>
+              <strong>Si vous acceptez&nbsp;:</strong> des cookies Google (_gcl_*, _ga, _ga_*) enregistrent l’annonce
+              qui vous a amené et les pages consultées, pendant 13&nbsp;mois au plus.
+            </li>
+            <li>
+              <strong>Si vous refusez&nbsp;:</strong> aucun cookie de mesure n’est déposé. Google reçoit seulement des
+              signaux sans identifiant, qui ne permettent pas de vous reconnaître.
+            </li>
+          </ul>
+          <p>
+            Votre choix est gardé six mois dans votre navigateur. Vous pouvez le changer à tout moment avec le lien
+            «&nbsp;Gérer les cookies&nbsp;» en bas de chaque page, ou ici&nbsp;:{" "}
+            <a data-consent-ouvrir="" href="#cookies">
+              gérer les cookies
+            </a>
+            .
+          </p>
+          <p>
+            La page contact intègre l’agenda Calendly&nbsp;: lorsque vous l’utilisez, Calendly peut déposer ses propres
+            cookies, soumis à son propre bandeau et à sa politique de confidentialité.
           </p>
 
           <h2>Mise à jour</h2>
-          <p>Dernière mise à jour&nbsp;: 8&nbsp;novembre 2026.</p>
+          <p>Dernière mise à jour&nbsp;: 30&nbsp;novembre 2026.</p>
         </div>
       </section>
     </main>

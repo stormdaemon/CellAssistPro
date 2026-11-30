@@ -4818,3 +4818,28 @@ main > article.blog-article + section {
   .contact-dock,
   .site-header__direct { display: none; }
 }
+
+/* Bandeau cookies : une fiche posée au coin du bureau, au-dessus de la barre de contact sur téléphone */
+.consentement {
+  position: fixed;
+  left: 1.2rem;
+  bottom: 1.2rem;
+  z-index: 85;
+  display: grid;
+  gap: 0.9rem;
+  width: min(30rem, calc(100% - 2.4rem));
+  padding: 1.2rem 1.3rem;
+  border-radius: 10px;
+  background-color: var(--papier);
+  background-image: var(--grain);
+  box-shadow: var(--ombre-souleve);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.consentement a { text-decoration: underline; text-underline-offset: 3px; }
+.consentement__choix { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.consentement__choix .button { min-height: 2.8em; font-size: 0.9rem; }
+@media (max-width: 760px) {
+  .consentement { left: 0.6rem; bottom: calc(58px + 0.6rem + env(safe-area-inset-bottom)); width: calc(100% - 1.2rem); }
+}
+@media print { .consentement { display: none; } }

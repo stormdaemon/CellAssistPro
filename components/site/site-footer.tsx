@@ -87,6 +87,9 @@ export function SiteFooter() {
           <p>© 2026 CelAssistPro — Tous droits réservés</p>
           <Link href="/mentions-legales">Mentions légales</Link>
           <Link href="/politique-confidentialite">Politique de confidentialité</Link>
+          <a data-consent-ouvrir="" href="/politique-confidentialite#cookies">
+            Gérer les cookies
+          </a>
         </div>
       </div>
     </footer>
