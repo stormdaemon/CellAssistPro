@@ -172,5 +172,5 @@ export const article: BlogArticle = {
       "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F38586"
     }
   ],
-  "related": ["automatiser-relances-factures", "relance-impayes-tpe-amiable", "delais-paiement-professionnels"]
+  "related": ["automatiser-relances-factures", "relance-impayes-tpe-amiable", "delais-paiement-professionnels", "fraude-changement-rib-fournisseur"]
 };

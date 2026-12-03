@@ -24,7 +24,7 @@ const categoryAnchor = (category: string) => category.toLowerCase().replaceAll("
 
 /** Articles piliers mis à la une (repli : les premiers articles si l'un manque). */
 const FEATURED_SLUGS = [
-  "calendrier-facturation-electronique",
+  "facturation-electronique-suspension-tpe-moratoire",
   "tarif-assistante-administrative-independante-facteurs",
   "relance-facture-impayee",
 ];

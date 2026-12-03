@@ -90,5 +90,6 @@ export const article: BlogArticle = {
     "calendrier-facturation-electronique",
     "e-reporting-definition-calendrier",
     "facturation-electronique-micro-entrepreneur",
+    "facturation-electronique-suspension-tpe-moratoire",
   ],
 };

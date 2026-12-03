@@ -1,4 +1,14 @@
 import type { BlogArticle } from "./types";
+import { article as n0 } from "./articles/facturation-electronique-suspension-tpe-moratoire";
+import { article as n1 } from "./articles/fin-regime-simplifie-tva-2027";
+import { article as n2 } from "./articles/mail-dgfip-facturation-electronique-arnaque";
+import { article as n3 } from "./articles/checklist-administrative-fin-annee-tpe";
+import { article as n4 } from "./articles/micro-entrepreneur-ce-qui-change-2027";
+import { article as n5 } from "./articles/agent-ia-tpe-que-lui-confier";
+import { article as n6 } from "./articles/ia-donnees-clients-rgpd-tpe";
+import { article as n7 } from "./articles/voeux-professionnels-2027-modeles";
+import { article as n8 } from "./articles/rge-obligatoire-entreprise-qui-facture-2027";
+import { article as n9 } from "./articles/fraude-changement-rib-fournisseur";
 import { article as a0 } from "./articles/assistante-virtuelle-charente-tpe";
 import { article as a1 } from "./articles/secretaire-independante-angouleme-ou-recrutement";
 import { article as a2 } from "./articles/externalisation-administrative-charente-guide-dirigeant";
@@ -78,7 +88,7 @@ import { article as a75 } from "./articles/plateforme-agreee-gratuite";
 import { article as a76 } from "./articles/retenue-de-garantie-caution-bancaire";
 import { article as a77 } from "./articles/situation-de-travaux-exemple";
 
-export const blogArticles: BlogArticle[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36, a37, a38, a39, a40, a41, a42, a43, a44, a45, a46, a47, a48, a49, a50, a51, a52, a53, a54, a55, a56, a57, a58, a59, a60, a61, a62, a63, a64, a65, a66, a67, a68, a69, a70, a71, a72, a73, a74, a75, a76, a77];
+export const blogArticles: BlogArticle[] = [n0, n1, n2, n3, n4, n5, n6, n7, n8, n9, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36, a37, a38, a39, a40, a41, a42, a43, a44, a45, a46, a47, a48, a49, a50, a51, a52, a53, a54, a55, a56, a57, a58, a59, a60, a61, a62, a63, a64, a65, a66, a67, a68, a69, a70, a71, a72, a73, a74, a75, a76, a77];
 
 export const blogCategories = Array.from(new Set(blogArticles.map((article) => article.category)));
 

@@ -112,6 +112,7 @@ export const article: BlogArticle = {
   "related": [
     "situation-de-travaux-exemple",
     "gestion-administrative-artisan-batiment",
-    "autoliquidation-tva-sous-traitance-btp"
+    "autoliquidation-tva-sous-traitance-btp",
+    "rge-obligatoire-entreprise-qui-facture-2027"
   ]
 };
