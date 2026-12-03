@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "mail DGFiP facturation électronique",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/mail-dgfip-facturation-electronique-arnaque.jpg",
+    "alt": "Main hésitant au-dessus du pavé tactile d'un ordinateur portable affichant une boîte de réception floue, une loupe posée à côté",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Le courriel est réel : de nombreux professionnels le signalent depuis avril 2026, même si l'administration n'en publie pas le modèle. Il demande à votre entreprise de désigner une plateforme agréée pour recevoir ses factures électroniques, directement ou par l'intermédiaire de son logiciel, de sa banque ou de son expert-comptable. Les reproductions publiées du message ne demandent ni paiement, ni mot de passe, ni RIB (relevé d'identité bancaire) : toute demande de ce type est un signe de fraude.",
     "Un mail sincère et un faux peuvent se ressembler, et une fuite de données de la DGFiP (direction générale des finances publiques) à l'été 2026 rend les faux plus crédibles. Voici comment reconnaître un faux, comment vérifier vous-même, et que faire si vous avez déjà cliqué. Pour organiser la démarche avec un appui, la page [facturation électronique](/facturation-electronique) présente l'accompagnement possible."

@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "vœux professionnels 2027",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/voeux-professionnels-2027-modeles.jpg",
+    "alt": "Cartes de vœux vierges, enveloppes kraft, stylo plume et brin de sapin sur un bureau en bois",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Pour vos vœux professionnels 2027, envoyez-les dès la reprise, lundi 4 janvier 2027 pour beaucoup d'entreprises, et au plus tard le 31 janvier 2027, date butoir d'usage et non règle légale. Une carte manuscrite convient à vos clients clés, un e-mail personnalisé aux autres. Gardez le tutoiement ou le vouvoiement déjà en usage, remerciez pour un élément précis, et ajoutez au besoin une seule information utile pour 2027, sans argument commercial.",
     "Une liste de formules toutes faites ne suffit pas : un message de vœux se lit mieux quand il parle de votre relation. Voici une méthode courte, puis neuf modèles à copier et adapter. Si vous préférez confier l'envoi et la mise à jour de vos listes, une [secrétaire indépendante](/secretaire-independante) peut s'en charger, à titre d'option."

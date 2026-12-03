@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "checklist fin d'année entreprise",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/checklist-administrative-fin-annee-tpe.jpg",
+    "alt": "Bureau rangé en fin d'année avec boîtes d'archives, classeurs, carnet de liste à cocher et guirlande lumineuse",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Avant le 31 décembre 2026, une TPE doit d'abord régler les échéances datées : le solde de la CFE (cotisation foncière des entreprises) le 15 décembre si elle n'est pas mensualisée, l'acompte d'impôt sur les sociétés (IS) le 15 décembre si elle y est soumise, et le dernier acompte de TVA (taxe sur la valeur ajoutée) du régime simplifié entre le 15 et le 24 décembre. Elle doit ensuite clore son exercice au 31 décembre, avec l'inventaire et les pièces comptables. Pour 2027, les deux sujets à préparer sont la fin du régime simplifié de TVA au 1er janvier 2027 et la réception des factures électroniques par une plateforme agréée.",
     "Chaque ligne indique si la démarche est une obligation, avec la population concernée, ou une bonne pratique sans sanction. Les dates viennent des calendriers fiscaux publiés par l'administration. Si vous préférez confier le rassemblement de ces pièces, une [assistante administrative](/assistante-administrative) peut le faire avec vous, comme une option parmi d'autres."

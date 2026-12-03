@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "agent IA TPE",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/agent-ia-tpe-que-lui-confier.jpg",
+    "alt": "Dirigeant de petite entreprise qui suit un tableau de bord sur son ordinateur portable et prend des notes dans un carnet",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Une TPE (très petite entreprise) peut confier à un agent IA, c'est-à-dire un logiciel qui agit à votre place, les tâches qui se rattrapent facilement : trier et résumer des mails, chercher un document, préparer des brouillons. Tout ce qui part chez un client ou modifie un fichier, comme une relance, un devis ou un rendez-vous, doit être préparé par l'agent puis validé par un humain avant l'envoi. Ce qui engage de l'argent, des accès ou des données sensibles (paiement, changement de RIB, mots de passe) reste entre vos mains, comme le recommande l'ANSSI, l'Agence nationale de la sécurité des systèmes d'information.",
     "Un agent n'est pas un simple assistant de discussion : il ouvre vos mails, votre agenda et vos fichiers. Une grille simple, déléguer, superviser ou garder, permet de trancher tâche par tâche. Si vous préférez faire cadrer ce travail, [une assistante formée à l'automatisation](/bras-droit-automatisation) peut le préparer avec vous, comme une option parmi d'autres."

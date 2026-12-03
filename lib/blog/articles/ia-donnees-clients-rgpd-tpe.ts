@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "ChatGPT RGPD",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/ia-donnees-clients-rgpd-tpe.jpg",
+    "alt": "Dossier clients fermé par un petit cadenas posé à côté d'un ordinateur portable affichant une conversation",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Dans la version gratuite ou personnelle de ChatGPT, ou d'une autre intelligence artificielle (IA) grand public, une très petite entreprise (TPE) ne doit pas saisir de données clients identifiables, ni d'informations couvertes par le secret professionnel. Pour des données clients, il faut une offre professionnelle qui n'entraîne pas ses modèles sur vos contenus, un contrat de sous-traitance, et l'habitude de pseudonymiser les textes avant de les coller. Ces règles reprennent les recommandations de la Commission nationale de l'informatique et des libertés (CNIL) et de l'Agence nationale de la sécurité des systèmes d'information (ANSSI), vérifiées au 3 décembre 2026.",
     "Ces décisions tiennent en quelques points qu'on règle une fois, puis qu'on applique à chaque saisie. Si vous préférez confier ce suivi à quelqu'un qui le connaît, un [accompagnement en automatisation et IA](/bras-droit-automatisation) reste une option parmi d'autres."

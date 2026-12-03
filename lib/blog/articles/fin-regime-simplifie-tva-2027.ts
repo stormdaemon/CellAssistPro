@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "fin du régime simplifié de TVA 2027",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/fin-regime-simplifie-tva-2027.jpg",
+    "alt": "Bureau d'artisan dans un atelier avec calculatrice, classeur de justificatifs, ordinateur portable et calendrier mural en quatre trimestres",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Le régime simplifié d'imposition (RSI) de la TVA (taxe sur la valeur ajoutée) disparaît au 1er janvier 2027 : la déclaration annuelle CA12 et les acomptes semestriels n'existent plus à partir de cette date. Aucune démarche n'est à faire, car l'administration fiscale bascule chaque entreprise concernée vers la déclaration CA3, trimestrielle si son chiffre d'affaires ne dépasse pas 1 000 000 € l'année précédente, mensuelle au-delà. Pour un exercice calé sur l'année civile, le dernier acompte se paie entre le 15 et le 24 décembre 2026, et la dernière CA12 se dépose au plus tard le 4 mai 2027.",
     "Cette bascule concerne les entreprises placées aujourd'hui sous le RSI. Pour un artisan du BTP, ce qui change surtout, c'est le suivi : encaissements de chaque trimestre, taux réduits et sous-traitance se déclarent sur la CA3. Si ce suivi vous prend trop de temps, une [assistante administrative spécialisée dans le BTP](/assistante-administrative-btp) peut le tenir à votre place, à votre choix."
