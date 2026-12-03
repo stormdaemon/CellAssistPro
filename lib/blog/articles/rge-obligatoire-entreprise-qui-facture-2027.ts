@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "RGE sous-traitance 2027",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/rge-obligatoire-entreprise-qui-facture-2027.jpg",
+    "alt": "Artisan qui pose des panneaux d'isolation sur une maison en pierre en Charente, un collègue tenant un porte-documents au premier plan",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "À partir du 1er janvier 2027, l'entreprise qui facture des travaux de rénovation énergétique sous-traités doit détenir un signe de qualité, même si elle ne pose rien elle-même. Ce signe est un RGE (reconnu garant de l'environnement) ou la nouvelle certification prévue pour les entreprises qui sous-traitent. L'obligation vient de l'article 26 de la loi n° 2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques, précisée par le décret n° 2026-774 du 12 août 2026 et l'arrêté du 30 septembre 2026.",
     "Ce texte change la paperasse de l'artisan qui confie une partie de ses chantiers, et celle du sous-traitant qui travaille pour lui. Les règles ci-dessous sont celles des textes publiés au 3 décembre 2026, et ce qui dépend du budget 2027 est signalé à part. Une [assistante administrative spécialisée BTP](/assistante-administrative-btp) peut rassembler les pièces de ces dossiers avec vous, sans remplacer votre organisme de qualification ni un avocat."

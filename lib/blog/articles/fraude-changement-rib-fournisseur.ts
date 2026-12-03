@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "keyword": "fraude au faux RIB",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/fraude-changement-rib-fournisseur.jpg",
+    "alt": "Femme au bureau qui vérifie une facture papier au téléphone devant son ordinateur portable",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Un changement de RIB fournisseur reçu par mail ne doit jamais être enregistré sans un contre-appel au fournisseur, passé sur un numéro que vous connaissiez déjà, puis une validation par une deuxième personne. La vérification du bénéficiaire, obligatoire pour les banques de la zone euro depuis le 9 octobre 2025, contrôle seulement que le nom saisi correspond au titulaire du compte : elle ne dit pas si ce compte appartient à votre fournisseur. Depuis l'arrêt de la Cour de cassation du 17 juin 2026, payer une personne qui usurpe votre fournisseur ne vous libère pas de votre dette envers lui.",
     "Le risque est le plus élevé quand une seule personne reçoit la facture, saisit le RIB et valide le paiement, ce qui est le quotidien de beaucoup de TPE. La procédure ci-dessous tient en sept étapes, avec un modèle de réponse au fournisseur et les gestes à faire si le virement est déjà parti. Si vous cherchez quelqu'un pour tenir ce contrôle à vos côtés, une [assistante administrative](/assistante-administrative) peut jouer le rôle de deuxième personne, en option."

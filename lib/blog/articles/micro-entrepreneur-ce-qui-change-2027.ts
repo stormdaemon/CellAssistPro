@@ -9,6 +9,11 @@ export const article: BlogArticle = {
   "category": "Organisation TPE",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
+  "image": {
+    "src": "/images/blog/micro-entrepreneur-ce-qui-change-2027.jpg",
+    "alt": "Indépendante qui travaille chez elle devant son ordinateur portable, un carnet ouvert et une tasse sur la table",
+    "credit": "Illustration générée par IA (Gemini)"
+  },
   "intro": [
     "Au 1er janvier 2027, les plafonds de chiffre d'affaires du micro-entrepreneur (83 600 € pour les prestations de services, 203 100 € pour la vente) et les seuils de franchise de taxe sur la valeur ajoutée (TVA) ne changent pas. Aucun changement de taux de cotisations n'a été annoncé à ce jour. Ce qui bouge concerne surtout les formalités : la mention de TVA sur les factures est recodifiée, la déclaration annuelle de TVA (CA12) disparaît pour ceux qui facturent la TVA, les codes APE (activité principale exercée) sont renouvelés, et la facture électronique devient obligatoire à l'émission au 1er septembre 2027.",
     "Les dates se mélangent vite quand on dirige seul son activité. Ce guide sépare ce qui est acquis par un texte publié de ce qui dépend encore du vote du budget, puis donne une check-list pour janvier. Si ce suivi vous prend trop de temps, une [assistante administrative](/assistante-administrative) peut s'en charger avec vous."
