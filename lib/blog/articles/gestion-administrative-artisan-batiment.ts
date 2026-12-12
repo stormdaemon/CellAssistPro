@@ -108,7 +108,7 @@ export const article: BlogArticle = {
       "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis"
     }
   ],
-  "related": [
+  "related": ["aide-embauche-apprenti-2027", 
     "situation-de-travaux-exemple",
     "retenue-de-garantie-caution-bancaire",
     "autoliquidation-tva-sous-traitance-btp",

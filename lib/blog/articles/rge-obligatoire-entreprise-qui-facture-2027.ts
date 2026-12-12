@@ -174,5 +174,5 @@ export const article: BlogArticle = {
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000889241"
     }
   ],
-  "related": ["autoliquidation-tva-sous-traitance-btp", "gestion-administrative-artisan-batiment", "retenue-de-garantie-caution-bancaire"]
+  "related": ["maprimerenov-2027-artisans", "autoliquidation-tva-sous-traitance-btp", "gestion-administrative-artisan-batiment", "retenue-de-garantie-caution-bancaire"]
 };

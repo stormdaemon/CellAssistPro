@@ -82,5 +82,5 @@ export const article: BlogArticle = {
       "url": "https://www.impots.gouv.fr/le-prelevement-mensuel-ou-lecheance-de-la-cfe-de-lifer-et-des-taxes-foncieres"
     }
   ],
-  "related": ["classement-documents-entreprise-simple", "reorganiser-gestion-administrative-entreprise", "organiser-gestion-creation-entreprise"]
+  "related": ["cfe-cotisation-fonciere-entreprises-paiement", "classement-documents-entreprise-simple", "reorganiser-gestion-administrative-entreprise", "organiser-gestion-creation-entreprise"]
 };

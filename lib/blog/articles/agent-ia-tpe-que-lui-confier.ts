@@ -188,5 +188,5 @@ export const article: BlogArticle = {
       "url": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence"
     }
   ],
-  "related": ["taches-a-automatiser-tpe", "trier-emails-automatiquement", "assistant-ia-tpe-utilite"]
+  "related": ["ai-act-tpe-obligations", "taches-a-automatiser-tpe", "trier-emails-automatiquement", "assistant-ia-tpe-utilite"]
 };

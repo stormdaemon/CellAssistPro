@@ -182,5 +182,5 @@ export const article: BlogArticle = {
       "url": "https://entreprendre.service-public.gouv.fr/actualites/A18953"
     }
   ],
-  "related": ["echeances-urssaf-tva-assurances", "organiser-gestion-creation-entreprise", "classement-documents-entreprise-simple"]
+  "related": ["budget-2027-ce-qui-change-tpe", "echeances-urssaf-tva-assurances", "organiser-gestion-creation-entreprise", "classement-documents-entreprise-simple"]
 };

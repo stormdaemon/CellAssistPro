@@ -64,5 +64,5 @@ export const article: BlogArticle = {
       "answer": "Ne jetez pas une pièce avant d'avoir vérifié avec votre expert-comptable la durée à respecter pour ce type de document. Les durées varient selon la nature des pièces, et votre cabinet vous indique la liste à conserver."
     }
   ],
-  "related": ["preparer-pieces-comptables-fil-de-leau", "reorganiser-gestion-administrative-entreprise", "organiser-gestion-creation-entreprise"]
+  "related": ["duree-conservation-documents-entreprise", "preparer-pieces-comptables-fil-de-leau", "reorganiser-gestion-administrative-entreprise", "organiser-gestion-creation-entreprise"]
 };

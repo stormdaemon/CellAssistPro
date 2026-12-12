@@ -168,5 +168,5 @@ export const article: BlogArticle = {
       "url": "https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf"
     }
   ],
-  "related": ["autoliquidation-tva-sous-traitance-btp", "preparer-pieces-comptables-fil-de-leau", "tableau-de-bord-tresorerie-tpe"]
+  "related": ["nouveau-code-ape-2027-naf-2025", "autoliquidation-tva-sous-traitance-btp", "preparer-pieces-comptables-fil-de-leau", "tableau-de-bord-tresorerie-tpe"]
 };

@@ -183,5 +183,5 @@ export const article: BlogArticle = {
       "url": "https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027"
     }
   ],
-  "related": ["preparer-cloture-comptable-tpe", "echeances-urssaf-tva-assurances", "relance-facture-impayee"]
+  "related": ["duree-conservation-documents-entreprise", "preparer-cloture-comptable-tpe", "echeances-urssaf-tva-assurances", "relance-facture-impayee"]
 };
