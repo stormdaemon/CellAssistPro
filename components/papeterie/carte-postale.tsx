@@ -21,7 +21,7 @@ export function CartePostale({ citation, signature }: CartePostaleProps) {
           <div className="carte-postale__tourne">
             <div aria-hidden="true" className="carte-postale__recto">
               <span>Bons baisers</span>
-              <strong>de Charente</strong>
+              <strong>de mes clients</strong>
             </div>
             <div className="carte-postale__verso">
               <div className="carte-postale__message">
@@ -38,7 +38,7 @@ export function CartePostale({ citation, signature }: CartePostaleProps) {
                   />
                 </span>
                 <span aria-hidden="true" className="carte-postale__cachet">
-                  Champagne-Vigny · Charente
+                  Champagne-Vigny · France
                 </span>
                 <span aria-hidden="true" className="carte-postale__lignes">
                   <span>À vous,</span>

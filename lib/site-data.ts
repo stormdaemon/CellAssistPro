@@ -12,7 +12,6 @@ export const SITE = {
     street: "3 Les Vignes de Chez Rullier",
     postalCode: "16250",
     town: "Champagne-Vigny",
-    department: "Charente",
     region: "Nouvelle-Aquitaine",
   },
   baseUrl: "https://celassistpro.fr",
@@ -43,7 +42,7 @@ export const SITE = {
  * (site, llms.txt, données structurées, profils tiers).
  */
 export const CANONICAL_DESCRIPTION =
-  "CelAssistPro est l'activité d'assistance administrative indépendante de Céline Bardan, basée à Champagne-Vigny (Charente) : délégation, structuration et automatisation de la gestion des TPE, artisans et indépendants, sur place en Charente et à distance partout en France.";
+  "CelAssistPro est l'activité d'assistance administrative indépendante de Céline Bardan, basée à Champagne-Vigny : délégation, structuration et automatisation de la gestion des TPE, artisans et indépendants, partout en France, à distance et sur place quand c'est possible.";
 
 /**
  * Libellés de CTA uniques sur tout le site : deux parcours, deux formulations.
@@ -80,7 +79,6 @@ export const NAVIGATION: NavItem[] = [
       { href: "/secretaire-independante", label: "Secrétariat externalisé", chemise: "ciel" },
       { href: "/bras-droit-automatisation", label: "Bras droit & automatisation", chemise: "lilas" },
       { href: "/facturation-electronique", label: "Facturation électronique", chemise: "saumon" },
-      { href: "/assistante-administrative-charente", label: "En Charente", chemise: "sauge" },
       { href: "/mes-offres", label: "Mes offres", chemise: "or" },
     ],
   },
@@ -149,66 +147,59 @@ export const FOOTER_NAVIGATION = NAVIGATION.flatMap((item) =>
 export const SEO = {
   home: {
     path: "/",
-    title: "Assistante administrative indépendante en Charente",
+    title: "Assistante administrative indépendante partout en France",
     description:
-      "Devis, factures, relances, pré-comptabilité : Céline Bardan prend en charge votre administratif, sur place autour d'Angoulême ou à distance.",
-    lastModified: "2026-10-28",
+      "Devis, factures, relances, pré-comptabilité : Céline Bardan prend en charge l'administratif de votre TPE, à distance partout en France ou sur place.",
+    lastModified: "2026-12-18",
   },
   assistance: {
     path: "/assistante-administrative",
     title: "Assistante administrative à distance pour TPE | CelAssistPro",
     description:
       "Devis, facturation, relances, pièces comptables, boîte mail : déléguez tout ou partie de votre gestion, à la mission ou au mois, partout en France.",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-18",
   },
   secretaire: {
     path: "/secretaire-independante",
     title: "Secrétaire indépendante : secrétariat externalisé pour TPE",
     description:
-      "Secrétariat externalisé pour TPE, artisans et indépendants : boîte mail, devis, factures, relances, classement, suivi. En Charente ou à distance.",
-    lastModified: "2026-10-28",
+      "Secrétariat externalisé pour TPE, artisans et indépendants : boîte mail, devis, factures, relances, classement, suivi. Partout en France.",
+    lastModified: "2026-12-18",
   },
   btp: {
     path: "/assistante-administrative-btp",
     title: "Assistante administrative BTP indépendante | CelAssistPro",
     description:
       "Devis, acomptes, situations, relances, pièces pour le comptable : l'administratif de vos chantiers tenu par une assistante du bâtiment depuis 2017.",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-18",
   },
   premium: {
     path: "/bras-droit-automatisation",
     title: "Bras droit administratif et automatisation pour TPE",
     description:
       "Circuits clairs, outils adaptés, relances et classements automatisés, assistants IA : votre TPE dépend moins de vous. Sans engagement, devis sous 48 h.",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-18",
   },
   invoicing: {
     path: "/facturation-electronique",
     title: "Facturation électronique 2026-2027 : guide TPE et artisans",
     description:
       "Réception obligatoire depuis septembre 2026, émission en 2027 pour les TPE : calendrier, plateforme agréée, sanctions et accompagnement pour être en règle.",
-    lastModified: "2026-10-28",
-  },
-  charente: {
-    path: "/assistante-administrative-charente",
-    title: "Assistante administrative à Angoulême et en Charente",
-    description:
-      "Assistante administrative indépendante basée à Champagne-Vigny : déplacements à Angoulême, Cognac, Barbezieux, Jarnac et dans toute la Charente.",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-18",
   },
   offers: {
     path: "/mes-offres",
     title: "Formules d'accompagnement administratif | CelAssistPro",
     description:
       "Structuration, restructuration ou pilotage automatisé : mission ponctuelle ou suivi mensuel pour TPE et PME, sans engagement, devis personnalisé sous 48 h.",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-18",
   },
   about: {
     path: "/a-propos",
-    title: "Céline Bardan, assistante administrative en Charente",
+    title: "Céline Bardan, assistante administrative indépendante",
     description:
       "BTS Assistant de gestion PME-PMI, 30 ans d'administratif et de pré-comptabilité, formée à l'IA : le parcours et la méthode de Céline Bardan.",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-18",
   },
   cases: {
     path: "/cas-concrets",
@@ -235,8 +226,8 @@ export const SEO = {
     path: "/contact",
     title: "Contact | CelAssistPro, Céline Bardan",
     description:
-      "Réservez un diagnostic gratuit de 15 minutes ou écrivez-moi : mission ponctuelle ou suivi régulier, en Charente ou à distance. Réponse sous 24 h ouvrées.",
-    lastModified: "2026-10-28",
+      "Réservez un diagnostic gratuit de 15 minutes ou écrivez-moi : mission ponctuelle ou suivi régulier, partout en France. Réponse sous 24 h ouvrées.",
+    lastModified: "2026-12-18",
   },
   legal: {
     path: "/mentions-legales",
@@ -261,7 +252,7 @@ export const heroProofs = [
   { text: "30 ans d'expertise administrative" },
   { text: "Depuis 2017 au cœur d'une entreprise du bâtiment" },
   { text: "IA & automatisation" },
-  { text: "Charente · à distance partout en France" },
+  { text: "Partout en France, à distance ou sur place" },
 ];
 
 /**
@@ -456,7 +447,7 @@ export const offerFaqs = [
   {
     question: "Comment travaillez-vous : sur place ou à distance ?",
     answer:
-      "Les deux. En Charente, je me déplace chez vous quand c'est utile — pour le diagnostic, la mise en place, ou un point régulier autour de vos vrais dossiers. Le reste du temps, et partout ailleurs en France, tout passe par des outils simples et sécurisés que je mets en place pour vous : si vous savez envoyer un email, vous savez travailler avec moi.",
+      "Les deux. Je me déplace chez vous quand c'est possible et utile — pour le diagnostic, la mise en place, ou un point régulier autour de vos vrais dossiers. Le reste du temps, où que vous soyez en France, tout passe par des outils simples et sécurisés que je mets en place pour vous : si vous savez envoyer un email, vous savez travailler avec moi.",
   },
   {
     question: "Et la confidentialité de mes données ?",

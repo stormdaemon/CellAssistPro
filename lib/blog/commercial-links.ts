@@ -39,10 +39,6 @@ const LINKS = {
     href: "/facturation-electronique",
     label: "le guide complet de la facturation électronique et l'accompagnement proposé",
   },
-  charente: {
-    href: "/assistante-administrative-charente",
-    label: "une assistante administrative qui se déplace en Charente",
-  },
   secretary: {
     href: "/secretaire-independante",
     label: "confier votre secrétariat à une secrétaire indépendante",
@@ -56,7 +52,7 @@ const BY_CATEGORY: Record<string, CommercialLink[]> = {
   "Organisation TPE": [LINKS.premium, LINKS.assistance, LINKS.diagnostic],
   "Facturation électronique": [LINKS.invoicing, LINKS.assistance, LINKS.cases],
   "Automatisation & IA": [LINKS.premium, LINKS.cases, LINKS.diagnostic],
-  "En Charente": [LINKS.charente, LINKS.assistance, LINKS.cases],
+  "En Charente": [LINKS.assistance, LINKS.secretary, LINKS.cases],
 };
 
 const FALLBACK = [LINKS.assistance, LINKS.premium, LINKS.diagnostic];

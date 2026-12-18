@@ -276,7 +276,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
                 <div>
                   <p>
                     <Link href="/a-propos">{SITE.founder}</Link>, assistante administrative indépendante
-                    basée à Champagne-Vigny, en Charente, fondatrice de CelAssistPro. Trente ans
+                    et fondatrice de CelAssistPro. Trente ans
                     d’administratif et de pré-comptabilité, et depuis 2017&nbsp;la gestion administrative
                     d’une entreprise du bâtiment&nbsp;: les méthodes décrites ici sont celles qu’elle applique
                     chaque semaine.

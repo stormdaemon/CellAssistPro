@@ -23,7 +23,7 @@ export const article: BlogArticle = {
       "heading": "Ce qu'un recrutement engage vraiment",
       "paragraphs": [
         "Embaucher une assistante, ce n'est pas seulement un salaire. Il faut gérer un contrat de travail, les charges patronales, les formalités d'embauche et une dépense fixe chaque mois, que le volume de travail soit fort ou faible. Pour un artisan ou un petit prestataire dont l'activité varie selon les saisons ou les chantiers, cette rigidité pèse lourd.",
-        "Pour les formats proposés à Angoulême et dans le département, voir la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente).",
+        "Pour les formats proposés à Angoulême et dans le département, voir la [page dédiée à l'assistance administrative en Charente](/assistante-administrative).",
         "Pour chiffrer le coût réel d'un salarié, le plus sûr est de passer par le [simulateur officiel de l'Urssaf](https://mon-entreprise.urssaf.fr) plutôt que par un pourcentage forfaitaire."
       ]
     },

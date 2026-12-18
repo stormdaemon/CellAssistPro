@@ -20,9 +20,9 @@ export function SiteFooter() {
               {SITE.legalName} · SIREN&nbsp;{fr(SITE.siren)}
             </span>
             <span>
-              {SITE.address.town} ({SITE.address.postalCode}), {SITE.address.department}
+              {SITE.address.town} ({SITE.address.postalCode})
             </span>
-            <span>Sur place en Charente, à distance partout en France</span>
+            <span>Partout en France, à distance ou sur place</span>
           </address>
 
           <div aria-hidden="true" className="site-footer__affranchissement">
@@ -33,7 +33,7 @@ export function SiteFooter() {
                 width={240}
                 height={455}
               />
-              <small>Charente</small>
+              <small>France</small>
             </span>
             <Tampon className="site-footer__cachet">
               <small>Champagne-Vigny</small>

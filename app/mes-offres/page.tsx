@@ -23,7 +23,7 @@ export default function OffersPage() {
 
       <PageHero
         objet={<SceneClasseurs />}
-        eyebrow="Gestion administrative TPE et PME · Charente et à distance"
+        eyebrow="Gestion administrative TPE et PME · Partout en France"
         title="Trois formules pour structurer, remettre à plat ou automatiser votre gestion"
       >
         <p>

@@ -41,9 +41,9 @@ const cursive = Playwrite_FR_Moderne({
 });
 
 export const metadata: Metadata = {
-  title: "Assistante administrative & bras droit en Charente | CelAssistPro",
+  title: "Assistante administrative & bras droit des TPE | CelAssistPro",
   description:
-    "Assistante administrative indépendante en Charente et à distance partout en France. Gestion, pré-compta, automatisation et expertise BTP pour TPE et artisans.",
+    "Assistante administrative indépendante, partout en France. Gestion, pré-compta, automatisation et expertise BTP pour TPE et artisans.",
   metadataBase: new URL(SITE.baseUrl),
   icons: {
     icon: [
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   // Pas de canonical ici : chaque page déclare la sienne (pageMetadata), sinon une page
   // sans métadonnées hériterait de celle de l'accueil.
   openGraph: {
-    title: "Assistante administrative & bras droit en Charente | CelAssistPro",
+    title: "Assistante administrative & bras droit des TPE | CelAssistPro",
     description:
       "Gestion administrative, pré-compta, structuration et automatisation pour TPE et artisans. Expertise particulière BTP.",
     url: SITE.baseUrl,
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Assistante administrative & bras droit en Charente | CelAssistPro",
+    title: "Assistante administrative & bras droit des TPE | CelAssistPro",
     description:
       "Gestion administrative, pré-compta, structuration et automatisation pour TPE et artisans. Expertise particulière BTP.",
     images: ["/images/og-default.jpg"],

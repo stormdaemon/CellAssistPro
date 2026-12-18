@@ -48,6 +48,12 @@ const nextConfig: NextConfig = {
         destination: "/diagnostic",
         permanent: true,
       },
+      {
+        // Décembre 2026 : le site ne se limite plus à la Charente, la page locale est fusionnée.
+        source: "/assistante-administrative-charente",
+        destination: "/assistante-administrative",
+        permanent: true,
+      },
       ...Object.entries(MERGED_ARTICLES).map(([from, to]) => ({
         source: `/blog/${from}`,
         destination: `/blog/${to}`,

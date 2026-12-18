@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "Le secrétariat à distance consiste à confier à distance la gestion administrative courante d'une entreprise : facturation, relances, classement, pièces comptables. Le télésecrétariat désigne souvent, lui, un service d'accueil téléphonique. CelAssistPro, l'activité de Céline Bardan, propose le premier, pas le second.",
-    "Pour les formats de collaboration en Charente, sur place et à distance, voir la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente)."
+    "Pour les formats de collaboration en Charente, sur place et à distance, voir la [page dédiée à l'assistance administrative en Charente](/assistante-administrative)."
   ],
   "sections": [
     {

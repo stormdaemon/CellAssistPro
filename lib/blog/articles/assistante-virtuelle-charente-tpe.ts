@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "Une assistante virtuelle administrative reprend, pour une TPE, les tâches qui vous échappent : devis, factures, relances, classement et pré-comptabilité. CelAssistPro, l'activité de Céline Bardan, intervient sur place dans toute la Charente et à distance partout en France, avec les mêmes outils et la même rigueur de suivi.",
-    "Le format dépend de votre implantation. Les conditions de déplacement en Charente sont décrites sur la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente)."
+    "Le format dépend de votre implantation. Les conditions de déplacement en Charente sont décrites sur la [page dédiée à l'assistance administrative en Charente](/assistante-administrative)."
   ],
   "sections": [
     {

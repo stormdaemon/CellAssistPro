@@ -2715,115 +2715,6 @@ main li > span a:not([class]):hover,
   white-space: nowrap;
 }
 
-/* La carte dépliée */
-.scene--carte .scene__libre { width: 100%; }
-.carte {
-  position: relative;
-  width: 100%;
-  padding: 0.4em 0.4em 1.4em;
-  background-color: #fbf7ea;
-  background-image:
-    linear-gradient(90deg, rgba(36, 19, 92, 0.075), transparent 14%, transparent 86%, rgba(36, 19, 92, 0.09)),
-    linear-gradient(180deg, rgba(36, 19, 92, 0.06), transparent 16%, transparent 84%, rgba(36, 19, 92, 0.05));
-  background-size: 33.34% 100%, 100% 50%;
-  box-shadow: var(--ombre-souleve);
-  transform: perspective(1200px) rotateX(calc(var(--iy, 0) * -5deg)) rotateY(calc(var(--ix, 0) * 6deg));
-  transition: transform 0.25s ease-out;
-  animation: carte-depliee 1s var(--ressort) 0.15s both;
-}
-@keyframes carte-depliee {
-  from { opacity: 0; clip-path: inset(0 66% 50% 0); }
-  to { opacity: 1; clip-path: inset(-20px); }
-}
-.carte__dessin { width: 100%; height: auto; overflow: visible; }
-.carte__contour {
-  fill: #dcebd2;
-  fill-opacity: 0;
-  stroke: var(--encre);
-  stroke-width: 3;
-  stroke-linejoin: round;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  animation: trace 2.2s var(--trait) 0.5s forwards, carte-remplie 0.8s ease 2.2s forwards;
-}
-@keyframes carte-remplie { to { fill-opacity: 1; } }
-.carte__zone { fill: transparent; }
-.carte__punaise {
-  fill: var(--rouge);
-  stroke: #fff;
-  stroke-width: 2.2;
-  transform-box: fill-box;
-  transform-origin: center;
-  transition: scale 0.3s var(--ressort);
-  animation: punaise 0.55s var(--ressort) calc(1.5s + var(--i) * 0.11s) both;
-}
-@keyframes punaise {
-  from { opacity: 0; transform: translateY(-46px) scale(1.9); }
-}
-.carte__commune { cursor: pointer; }
-.carte__commune:hover .carte__punaise { scale: 1.5; }
-.carte__fil {
-  stroke: var(--encre-vive);
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  transition: stroke-dashoffset 0.45s var(--trait);
-}
-.carte__commune:hover .carte__fil { stroke-dashoffset: 0; }
-.carte__nom,
-.carte__base text {
-  fill: var(--encre);
-  font-family: var(--font-machine), monospace;
-  font-size: 15px;
-  font-weight: 700;
-  paint-order: stroke;
-  stroke: #fbf7ea;
-  stroke-width: 4px;
-  stroke-linejoin: round;
-}
-.carte__nom { opacity: 0; transition: opacity 0.2s; pointer-events: none; }
-.carte__commune--principale .carte__nom { opacity: 1; }
-.carte__commune:hover .carte__nom { opacity: 1; }
-.carte__dessin:has(.carte__commune:hover) .carte__commune:not(:hover) .carte__nom { opacity: 0; }
-.carte__distance { display: none; }
-.carte__commune:hover .carte__distance { display: inline; }
-.carte__base circle { fill: var(--encre-vive); stroke: #fff; stroke-width: 2.4; }
-.carte__onde {
-  fill: var(--encre-vive);
-  opacity: 0.5;
-  stroke: none;
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: onde 2.2s ease-out infinite;
-}
-@keyframes onde {
-  from { opacity: 0.55; transform: scale(1); }
-  to { opacity: 0; transform: scale(3.6); }
-}
-.carte__titre {
-  position: absolute;
-  left: 1.4em;
-  top: 1.2em;
-  padding: 0.3em 0.7em;
-  background: var(--encre);
-  color: #fff;
-  font-size: 1.05em;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.carte__consigne {
-  position: absolute;
-  right: 1.4em;
-  bottom: 0.7em;
-  font-family: var(--font-main), cursive;
-  font-size: 1.1em;
-}
-@media (hover: none) {
-  .carte__consigne { display: none; }
-}
-
 /* L'étagère de classeurs */
 .scene--etagere { display: flex; align-items: center; }
 .etagere { width: 100%; }
@@ -4666,7 +4557,7 @@ main > article.blog-article + section {
   box-shadow: var(--ombre-souleve);
 }
 
-/* La carte de visite, aussi sur la page Charente */
+/* La carte de visite */
 .narrow > .contact-list {
   width: fit-content;
   max-width: 100%;

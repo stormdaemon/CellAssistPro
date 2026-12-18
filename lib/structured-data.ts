@@ -21,17 +21,8 @@ const personRef = {
 
 const wikidata = (id: string) => `https://www.wikidata.org/wiki/${id}`;
 
-/** Zone desservie : sur place en Charente, à distance dans toute la France. */
-const AREA_SERVED = [
-  { "@type": "AdministrativeArea", name: "Charente", sameAs: wikidata("Q3266") },
-  { "@type": "City", name: "Angoulême", sameAs: wikidata("Q134346") },
-  { "@type": "AdministrativeArea", name: "Grand Angoulême", sameAs: wikidata("Q42848665") },
-  { "@type": "City", name: "Cognac", sameAs: wikidata("Q285") },
-  { "@type": "City", name: "Barbezieux-Saint-Hilaire", sameAs: wikidata("Q376476") },
-  { "@type": "City", name: "Jarnac", sameAs: wikidata("Q217173") },
-  { "@type": "City", name: "Champagne-Vigny", sameAs: wikidata("Q1344459") },
-  { "@type": "Country", name: "France", sameAs: wikidata("Q142") },
-];
+/** Zone desservie : toute la France, à distance et sur place quand c'est possible. */
+const AREA_SERVED = [{ "@type": "Country", name: "France", sameAs: wikidata("Q142") }];
 
 const SERVICE_PAGES = [
   {
@@ -68,7 +59,7 @@ export function siteGraphJsonLd() {
         name: SITE.name,
         alternateName: "Cel Assist Pro",
         description:
-          "Assistante administrative indépendante et bras droit des TPE, en Charente et à distance partout en France.",
+          "Assistante administrative indépendante et bras droit des TPE, partout en France.",
         inLanguage: "fr-FR",
         publisher: { "@id": ORGANIZATION_ID },
       },
@@ -158,7 +149,7 @@ export function siteGraphJsonLd() {
         image: `${SITE.baseUrl}/images/celine/02-celine-avatar-google-linkedin.jpg`,
         jobTitle: "Assistante administrative indépendante et directrice des opérations externalisée",
         description:
-          "Fondatrice de CelAssistPro, Céline Bardan cumule 30 ans d'expérience administrative et pré-comptable, tient depuis 2017 l'administratif d'une entreprise du bâtiment en Charente et s'est formée à l'automatisation et à l'intelligence artificielle.",
+          "Fondatrice de CelAssistPro, Céline Bardan cumule 30 ans d'expérience administrative et pré-comptable, tient depuis 2017 l'administratif d'une entreprise du bâtiment et s'est formée à l'automatisation et à l'intelligence artificielle.",
         worksFor: { "@id": ORGANIZATION_ID },
         knowsAbout: [
           "Gestion administrative des TPE",
@@ -176,7 +167,7 @@ export function siteGraphJsonLd() {
         },
         memberOf: [
           { "@type": "Organization", name: "CPME" },
-          { "@type": "Organization", name: "BNI Charente Grand Sud" },
+          { "@type": "Organization", name: "BNI" },
         ],
         sameAs: [SITE.socials.linkedin],
       },
@@ -260,7 +251,7 @@ export function profilePageJsonLd() {
     "@type": "ProfilePage",
     "@id": `${SITE.baseUrl}/a-propos#webpage`,
     url: `${SITE.baseUrl}/a-propos`,
-    name: "Céline Bardan, assistante administrative en Charente",
+    name: "Céline Bardan, assistante administrative indépendante",
     inLanguage: "fr-FR",
     isPartOf: { "@id": WEBSITE_ID },
     mainEntity: { "@id": PERSON_ID },

@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "L'externalisation administrative consiste à confier à une prestataire extérieure le suivi courant de la gestion d'une TPE : devis, factures, relances, classement et pièces pour le comptable. Le dirigeant garde la direction et les décisions. Ce guide explique comment le faire en Charente sans perdre le contrôle de son entreprise.",
-    "Pour les formats proposés dans le département, sur place et à distance, voir la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente)."
+    "Pour les formats proposés dans le département, sur place et à distance, voir la [page dédiée à l'assistance administrative en Charente](/assistante-administrative)."
   ],
   "sections": [
     {

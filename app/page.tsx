@@ -70,10 +70,10 @@ const services: { href: string; label: string; text: string; chemise: Chemise }[
     chemise: "lilas",
   },
   {
-    href: "/assistante-administrative-charente",
-    label: "Assistante administrative en Charente",
-    text: "déplacements à Angoulême, Cognac, Barbezieux, Jarnac et dans toute la Charente.",
-    chemise: "sauge",
+    href: "/mes-offres",
+    label: "Formules d'accompagnement",
+    text: "mission ponctuelle ou suivi mensuel, de la structuration au pilotage automatisé.",
+    chemise: "or",
   },
 ];
 
@@ -83,11 +83,11 @@ export default function HomePage() {
   return (
     <main data-chemise="lilas">
       <Bureau>
-        <p className="eyebrow">Bras droit stratégique · Automatisation · Charente et à distance</p>
+        <p className="eyebrow">Bras droit stratégique · Automatisation · Partout en France</p>
         <h1>
           <Mots>Assistante administrative indépendante</Mots>{" "}
           <span className="home-hero__lieu">
-            <Mots>en Charente</Mots>
+            <Mots>partout en France</Mots>
             <TraitRouge />
           </span>
         </h1>
@@ -153,21 +153,21 @@ export default function HomePage() {
               <div className="story">
                 <p>
                   CelAssistPro est l’activité d’assistance administrative indépendante de Céline
-                  Bardan, entrepreneuse individuelle installée à Champagne-Vigny, en Charente. Elle
+                  Bardan, entrepreneuse individuelle installée à Champagne-Vigny. Elle
                   prend en charge la gestion administrative, commerciale et pré-comptable des
                   dirigeants de TPE, d’artisans et d’indépendants.
                 </p>
                 <p>
                   Devis et facturation, relances clients, suivi des règlements, préparation des
-                  pièces comptables, classement, gestion de la boîte mail&nbsp;: Céline Bardan se déplace
-                  dans toute la Charente et travaille à distance partout en France. Au-delà de la
+                  pièces comptables, classement, gestion de la boîte mail&nbsp;: Céline Bardan travaille
+                  à distance partout en France, et se déplace chez ses clients quand c’est possible. Au-delà de la
                   délégation, elle structure les circuits de gestion, met en place les outils et
                   automatise les tâches répétitives, jusqu’à des assistants d’intelligence
                   artificielle personnalisés.
                 </p>
                 <p>
                   Céline Bardan cumule trente ans d’expérience administrative et pré-comptable.
-                  Depuis 2017, elle tient l’administratif d’une entreprise du bâtiment en Charente,
+                  Depuis 2017, elle tient l’administratif d’une entreprise du bâtiment,
                   BR16BATIMENT. Ses tarifs ne sont pas publiés&nbsp;: chaque mission fait l’objet d’un
                   devis personnalisé, remis sous 48&nbsp;heures après un diagnostic gratuit de 15&nbsp;minutes.
                 </p>

@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "Par où commencer l'automatisation dans une TPE ou une PME de Charente ? Par une tâche simple, répétitive et bien délimitée, que l'on sait d'abord faire à la main. Un outil automatique accélère un circuit ; il ne crée pas d'ordre. C'est pourquoi la clarté des tâches compte davantage que la sophistication de l'outil.",
-    "CelAssistPro accompagne ces démarches à distance partout en France, et sur place dans la Charente, comme le précise la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente)."
+    "CelAssistPro accompagne ces démarches à distance partout en France, et sur place dans la Charente, comme le précise la [page dédiée à l'assistance administrative en Charente](/assistante-administrative)."
   ],
   "sections": [
     {

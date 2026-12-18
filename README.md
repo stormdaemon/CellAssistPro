@@ -1,6 +1,6 @@
 # CelAssistPro — Site vitrine
 
-Site de CelAssistPro (Céline Bardan, assistante administrative indépendante en Charente), développé avec Next.js 16, TypeScript et Bun. Déployé sur Netlify.
+Site de CelAssistPro (Céline Bardan, assistante administrative indépendante, partout en France), développé avec Next.js 16, TypeScript et Bun. Déployé sur Netlify.
 
 ## Stack
 

@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "Une assistante administrative peut reprendre la facturation, les relances et le classement d'une TPE de Saintes sans embauche. Céline Bardan, de CelAssistPro, travaille principalement à distance pour les entreprises de Saintes, située en Charente-Maritime : une rencontre de démarrage est possible, mais aucune présence régulière n'est prévue sur place.",
-    "Le détail de la zone d'intervention et des autres formats figure sur la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente). Dans tous les cas, le suivi courant se fait avec des outils partagés, des points réguliers et un calendrier convenu au départ."
+    "Le détail de la zone d'intervention et des autres formats figure sur la [page dédiée à l'assistance administrative en Charente](/assistante-administrative). Dans tous les cas, le suivi courant se fait avec des outils partagés, des points réguliers et un calendrier convenu au départ."
   ],
   "sections": [
     {

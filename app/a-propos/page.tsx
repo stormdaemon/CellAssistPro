@@ -24,14 +24,14 @@ export default function AboutPage() {
             <p className="eyebrow">Céline Bardan</p>
             <h1>
               <Mots>
-                Céline Bardan : 30 ans d'administratif, et depuis 2017 au cœur d'une entreprise du bâtiment en Charente
+                Céline Bardan : 30 ans d'administratif, et depuis 2017 au cœur d'une entreprise du bâtiment
               </Mots>
             </h1>
             <ul className="about-hero__chips" aria-label="En bref">
               <li>30&nbsp;ans d’expertise</li>
               <li>BTS Assistant de gestion PME-PMI</li>
               <li>Formée à l’IA et à l’automatisation</li>
-              <li>CPME · BNI Charente Grand Sud</li>
+              <li>CPME · Réseau BNI</li>
             </ul>
           </div>
           {/* La pile de photos : on les déplace pour voir celles du dessous. */}
@@ -66,7 +66,7 @@ export default function AboutPage() {
                 draggable={false}
                 sizes="(min-width: 900px) 340px, 70vw"
               />
-              <figcaption>En Charente</figcaption>
+              <figcaption>Toujours le sourire</figcaption>
             </figure>
             <figure
               className="polaroid"
@@ -97,14 +97,14 @@ export default function AboutPage() {
             <h2 id="qui-title">Qui est Céline Bardan&nbsp;?</h2>
             <p>
               Céline Bardan est la fondatrice de CelAssistPro, activité d’assistance administrative et de
-              direction des opérations externalisée basée en Charente. Titulaire d’un BTS Assistant de
+              direction des opérations externalisée. Titulaire d’un BTS Assistant de
               gestion PME-PMI, elle travaille depuis trente ans dans l’administratif, l’organisation et la
               pré-comptabilité des entreprises. Elle s’est formée à l’assistanat virtuel, puis à
               l’automatisation et à l’intelligence artificielle avec l’organisme L’Forme, et à la gestion du
               temps avec le GRETA CFA Aquitaine. Depuis 2017, elle tient l’administratif d’une entreprise du
-              bâtiment en Charente, BR16BATIMENT. Elle se déplace chez ses clients dans tout le département et
-              intervient à distance partout en France. Elle est adhérente de la CPME, membre du réseau BNI
-              Charente Grand Sud et conseillère municipale de sa commune.
+              bâtiment, BR16BATIMENT. Elle accompagne des clients partout en France, à distance, et se déplace
+              chez eux quand c’est possible. Elle est adhérente de la CPME, membre du réseau BNI et
+              conseillère municipale de sa commune.
             </p>
           </div>
         </div>
@@ -135,7 +135,7 @@ export default function AboutPage() {
             <h2>Une TPE vécue de l’intérieur</h2>
             <p>
               Je ne parle pas de la vie d’une TPE en théorie&nbsp;: je la vis. Associée d’une entreprise du
-              bâtiment en Charente, j’en assure l’organisation et la structuration du quotidien — suivi
+              bâtiment, j’en assure l’organisation et la structuration du quotidien — suivi
               administratif, coordination, anticipation des échéances. Quand je vous propose une méthode,
               c’est parce qu’elle tourne déjà, tous les jours, dans une vraie entreprise.
             </p>
@@ -148,13 +148,13 @@ export default function AboutPage() {
               gère.
             </p>
 
-            <h2>Sur place en Charente, à distance ailleurs</h2>
+            <h2>Partout en France, à distance comme sur place</h2>
             <p>
-              Je suis basée en Charente, et c’est une force&nbsp;: je me déplace chez mes clients dans tout le
-              département — rien ne remplace une rencontre autour de vos vrais dossiers. Au-delà, j’interviens à
-              distance partout en France, avec la même rigueur. Engagée localement — adhérente CPME, membre du
-              réseau BNI Charente Grand Sud, conseillère municipale de ma commune — je crois aux relations de
-              confiance qui durent.
+              J’accompagne des dirigeants partout en France. L’essentiel du travail se fait à distance, avec
+              des outils simples et sécurisés, et la même rigueur qu’en face à face. Quand c’est possible, je
+              me déplace aussi chez mes clients — rien ne remplace une rencontre autour de vos vrais dossiers.
+              Engagée — adhérente CPME, membre du réseau BNI, conseillère municipale de ma commune — je crois
+              aux relations de confiance qui durent.
             </p>
           </article>
 
@@ -180,7 +180,7 @@ export default function AboutPage() {
           </div>
           <div className="logo-strip" aria-label="Réseaux et formations">
             <span>CPME</span>
-            <span>BNI Charente Grand Sud</span>
+            <span>BNI</span>
             <span>GRETA CFA Aquitaine</span>
             <span>L’Forme</span>
           </div>

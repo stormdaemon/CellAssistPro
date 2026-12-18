@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "Une assistante administrative indépendante peut prendre en charge les devis, les relances, les factures et les pièces comptables d'un artisan ou d'une petite entreprise de Cognac, sans créer de poste salarié. CelAssistPro, l'activité de Céline Bardan basée à Champagne-Vigny, se déplace à Cognac, à environ 36 km, et travaille à distance pour le reste de la France.",
-    "Pour l'ensemble des services proposés en Charente, voir la page [assistante administrative en Charente](/assistante-administrative-charente). Pour les dossiers propres au bâtiment, la présentation est sur la page [assistance administrative BTP](/assistante-administrative-btp)."
+    "Pour l'ensemble des services proposés en Charente, voir la page [assistante administrative en Charente](/assistante-administrative). Pour les dossiers propres au bâtiment, la présentation est sur la page [assistance administrative BTP](/assistante-administrative-btp)."
   ],
   "sections": [
     {

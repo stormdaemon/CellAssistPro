@@ -56,7 +56,7 @@ export default function AssistanteAdministrativeBtpPage() {
           name: "Assistance administrative BTP externalisée",
           serviceType: "Gestion administrative externalisée pour artisans et entreprises du BTP",
           description:
-            "Devis, acomptes, relances, facturation et pièces pour le comptable, pour les artisans et entreprises du bâtiment. Sur place en Charente et à distance partout en France.",
+            "Devis, acomptes, relances, facturation et pièces pour le comptable, pour les artisans et entreprises du bâtiment, partout en France.",
           audience: "Artisans et entreprises du bâtiment",
         })}
       />
@@ -68,13 +68,13 @@ export default function AssistanteAdministrativeBtpPage() {
       >
         <p>
           CelAssistPro est l’activité d’assistance administrative indépendante de Céline Bardan,
-          basée à Champagne-Vigny (Charente). Depuis 2017, elle tient l’administratif de BR16BATIMENT,
-          une entreprise du bâtiment en Charente&nbsp;: devis, acomptes, relances, facturation et pièces
+          assistante administrative indépendante. Depuis 2017, elle tient l’administratif de BR16BATIMENT,
+          une entreprise du bâtiment&nbsp;: devis, acomptes, relances, facturation et pièces
           pour le comptable.
         </p>
         <p>
-          Elle intervient sur place en Charente et à distance partout en France, à la mission ou au
-          mois, sans recrutement.
+          Elle intervient partout en France, à distance ou sur place, à la mission ou au mois, sans
+          recrutement.
         </p>
         <div className="actions">
           <a className="button button--gold" href={SITE.calendlyUrl}>
@@ -288,18 +288,21 @@ export default function AssistanteAdministrativeBtpPage() {
           <div className="section-heading">
             <p className="eyebrow">Sur place et à distance</p>
             <h2 id="btp-local-title">
-              <Mots>Sur place en Charente, à distance ailleurs</Mots>
+              <Mots>Partout en France, à distance comme sur place</Mots>
             </h2>
           </div>
           <p>
-            Je suis basée à Champagne-Vigny, à environ 18&nbsp;km d’Angoulême à vol d’oiseau. En Charente, je
-            me déplace chez mes clients quand c’est utile. Ailleurs en France, je travaille à distance
-            avec des outils simples et sécurisés.
+            Je travaille avec des artisans et des entreprises du bâtiment partout en France. L’essentiel
+            se fait à distance, avec des outils simples et sécurisés&nbsp;: devis, factures et pièces
+            circulent sans que vous ayez à quitter le chantier. Quand c’est possible, je me déplace aussi
+            chez mes clients, pour le diagnostic ou la mise en place.
           </p>
           <p>
-            La page{" "}
-            <Link href="/assistante-administrative-charente">assistante administrative à Angoulême et en Charente</Link>{" "}
-            indique les communes où j’interviens sur place et les distances depuis mon lieu d’activité.
+            L’article{" "}
+            <Link href="/blog/assistante-administrative-distance-comment-ca-marche">
+              assistante administrative à distance&nbsp;: comment ça marche
+            </Link>{" "}
+            détaille le fonctionnement au quotidien.
           </p>
         </div>
       </section>

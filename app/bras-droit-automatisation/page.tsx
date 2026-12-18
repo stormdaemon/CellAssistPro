@@ -28,7 +28,7 @@ const positions = [
   },
   {
     title: "Assistante de direction externalisée",
-    text: "elle accompagne le dirigeant dans la gestion de ses dossiers et de son temps. Chez CelAssistPro, elle se fait à distance ou sur place en Charente, selon le besoin.",
+    text: "elle accompagne le dirigeant dans la gestion de ses dossiers et de son temps. Chez CelAssistPro, elle se fait à distance ou sur place, selon le besoin.",
   },
 ];
 
@@ -81,8 +81,8 @@ const faqs = [
 
 const related = [
   {
-    href: "/blog/automatisation-ia-pme-charente-par-ou-commencer",
-    label: "Automatisation et IA pour les PME de Charente : par où commencer ?",
+    href: "/blog/agent-ia-tpe-que-lui-confier",
+    label: "Agent IA en TPE : quoi lui confier, quoi superviser, quoi garder",
   },
   {
     href: "/blog/taches-a-automatiser-tpe",
@@ -170,8 +170,7 @@ export default function BrasDroitAutomatisationPage() {
               entreprise pour qu’elle dépende moins de son dirigeant.
             </p>
             <p>
-              Chez CelAssistPro, Céline Bardan, directrice des opérations externalisée basée en
-              Charente, intervient toujours dans le même ordre. D’abord structurer&nbsp;: définir qui fait
+              Chez CelAssistPro, Céline Bardan, directrice des opérations externalisée, intervient toujours dans le même ordre. D’abord structurer&nbsp;: définir qui fait
               quoi, quand et avec quel outil. Ensuite automatiser&nbsp;: relances, classements,
               formulaires, documents, transmissions et assistants d’intelligence artificielle. Enfin
               piloter&nbsp;: suivre les échéances et ajuster le système quand l’entreprise évolue.

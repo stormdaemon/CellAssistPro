@@ -30,7 +30,7 @@ const formats = [
   },
   {
     title: "Sur place",
-    text: "je me déplace en Charente quand c'est utile. Champagne-Vigny est à environ 18 km d'Angoulême, 15 km de Barbezieux-Saint-Hilaire et 36 km de Cognac.",
+    text: "je me déplace chez vous quand c'est possible et utile : pour le diagnostic, la mise en place ou un point régulier autour de vos dossiers.",
   },
   {
     title: "À distance",
@@ -61,7 +61,7 @@ const faqs = [
   {
     question: "Une assistante administrative indépendante peut-elle travailler à distance ?",
     answer:
-      "Oui. Partout en France, je travaille à distance avec des outils simples et sécurisés. En Charente, je me déplace quand c'est utile : pour le diagnostic, la mise en place ou un point régulier.",
+      "Oui. Partout en France, je travaille à distance avec des outils simples et sécurisés. Quand c'est possible, je me déplace aussi : pour le diagnostic, la mise en place ou un point régulier.",
   },
   {
     question: "Peut-on commencer par une petite mission ?",
@@ -112,8 +112,8 @@ const related = [
     label: "Peut-on confier une mission d'une heure à une assistante indépendante ?",
   },
   {
-    href: "/blog/externalisation-administrative-charente-guide-dirigeant",
-    label: "Externalisation administrative en Charente : le guide du dirigeant de TPE",
+    href: "/blog/externaliser-administratif-sans-perdre-controle",
+    label: "Externaliser la gestion administrative sans perdre le contrôle",
   },
   {
     href: "/blog/confidentialite-externalisation-administrative",
@@ -134,7 +134,7 @@ export default function AssistanceAdministrativePage() {
           serviceType:
             "Gestion administrative, commerciale et pré-comptable externalisée pour TPE et indépendants",
           description:
-            "Délégation de tout ou partie de la gestion administrative : devis, facturation, relances, pièces comptables, classement, boîte mail. Mission ponctuelle ou récurrente, sur place en Charente, à distance partout en France.",
+            "Délégation de tout ou partie de la gestion administrative : devis, facturation, relances, pièces comptables, classement, boîte mail. Mission ponctuelle ou récurrente, partout en France, à distance ou sur place.",
           audience: "Dirigeants de TPE, artisans et indépendants",
         })}
       />
@@ -150,8 +150,7 @@ export default function AssistanceAdministrativePage() {
         </p>
         <p>
           Je prends en charge tout ou partie de votre gestion administrative, commerciale et
-          pré-comptable, ponctuellement ou dans la durée, en Charente ou à distance partout en
-          France.
+          pré-comptable, ponctuellement ou dans la durée, partout en France.
         </p>
         <div className="actions">
           <a className="button button--gold" href={SITE.calendlyUrl}>
@@ -178,8 +177,8 @@ export default function AssistanceAdministrativePage() {
               </p>
               <p>
                 Le rythme se choisit&nbsp;: une mission ponctuelle, un accompagnement récurrent, ou les
-                deux. Je me déplace en Charente lorsque c’est utile et j’interviens ailleurs en France
-                à distance. Il n’y a pas de minimum d’heures, et les accompagnements sont sans
+                deux. J’interviens à distance partout en France, et je me déplace chez vous lorsque
+                c’est possible et utile. Il n’y a pas de minimum d’heures, et les accompagnements sont sans
                 engagement au-delà du préavis prévu au contrat.
               </p>
             </section>

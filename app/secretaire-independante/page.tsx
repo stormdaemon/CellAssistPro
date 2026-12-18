@@ -71,7 +71,7 @@ const faqs = [
   {
     question: "Une secrétaire indépendante peut-elle répondre au téléphone ?",
     answer:
-      "Non. Je ne propose ni permanence téléphonique ni prise d'appels en continu. Le secrétariat se fait avec les outils que nous installons ensemble, à distance ou sur place en Charente.",
+      "Non. Je ne propose ni permanence téléphonique ni prise d'appels en continu. Le secrétariat se fait avec les outils que nous installons ensemble, à distance ou sur place.",
   },
   {
     question: "Quelle différence avec une assistante administrative ?",
@@ -89,9 +89,9 @@ const faqs = [
       "Une clause de confidentialité figure dans chaque contrat, et les outils utilisés sont conformes au RGPD.",
   },
   {
-    question: "Faut-il être en Charente pour travailler avec vous ?",
+    question: "Faut-il être près de chez vous pour travailler ensemble ?",
     answer:
-      "Non. Je me déplace en Charente quand c'est utile ; ailleurs en France, le travail se fait à distance.",
+      "Non. Je travaille avec des entreprises partout en France, à distance ; je me déplace aussi chez vous quand c'est possible.",
   },
   {
     question: "Y a-t-il un engagement de durée ?",
@@ -102,12 +102,12 @@ const faqs = [
 
 const related = [
   {
-    href: "/blog/telesecretariat-charente",
-    label: "Secrétariat à distance ou télésecrétariat : quelle différence ?",
+    href: "/blog/collaboration-assistante-distance-semaine-type",
+    label: "Travailler à distance avec une assistante : à quoi ressemble une semaine type ?",
   },
   {
-    href: "/blog/secretaire-independante-angouleme-ou-recrutement",
-    label: "Secrétaire indépendante à Angoulême ou recrutement : le comparatif",
+    href: "/blog/cout-assistante-freelance-vs-salariee",
+    label: "Assistante freelance ou salariée : comparer les coûts sans se tromper",
   },
   {
     href: "/blog/tarif-assistante-administrative-independante-facteurs",
@@ -122,8 +122,8 @@ const related = [
     label: "Assistance administrative : ce que je peux déléguer",
   },
   {
-    href: "/assistante-administrative-charente",
-    label: "Assistance administrative en Charente : communes et déplacements",
+    href: "/mes-offres",
+    label: "Formules d'accompagnement : mission ponctuelle ou suivi mensuel",
   },
 ];
 
@@ -138,7 +138,7 @@ export default function SecretaireIndependantePage() {
           serviceType:
             "Secrétariat externalisé et secrétariat à distance pour TPE, artisans et indépendants",
           description:
-            "Secrétariat externalisé : devis, facturation, relances, pièces comptables, classement, suivi administratif et gestion de la boîte mail, à la mission ou au mois. Sur place en Charente, à distance partout en France. Pas de permanence téléphonique.",
+            "Secrétariat externalisé : devis, facturation, relances, pièces comptables, classement, suivi administratif et gestion de la boîte mail, à la mission ou au mois, partout en France. Pas de permanence téléphonique.",
           audience: "Dirigeants de TPE, artisans et indépendants",
         })}
       />
@@ -154,8 +154,8 @@ export default function SecretaireIndependantePage() {
           ou dans la durée.
         </p>
         <p>
-          Je suis Céline Bardan, basée à Champagne-Vigny, en Charente. J’interviens sur place en
-          Charente et à distance partout en France.
+          Je suis Céline Bardan, assistante administrative indépendante. J’interviens partout en
+          France, à distance, et sur place quand c’est possible.
         </p>
         <div className="actions">
           <a className="button button--gold" href={SITE.calendlyUrl}>
@@ -266,14 +266,16 @@ export default function SecretaireIndependantePage() {
             <section className="article-tile">
               <h2>Sur place ou à distance</h2>
               <p>
-                Champagne-Vigny est à environ 18&nbsp;km d’Angoulême, 15&nbsp;km de Barbezieux-Saint-Hilaire et
-                36&nbsp;km de Cognac. Je me déplace dans toute la Charente.
+                Où que vous soyez en France, le secrétariat se fait à distance, avec des outils simples
+                et sécurisés que nous installons ensemble. Quand c’est possible, je me déplace aussi chez
+                vous&nbsp;: pour le diagnostic, la mise en place ou un point régulier.
               </p>
               <p>
-                Ailleurs en France, à Saintes, Royan, Limoges ou plus loin, le secrétariat se fait à
-                distance, avec des outils simples et sécurisés. Le détail des déplacements se trouve
-                sur la page{" "}
-                <Link href="/assistante-administrative-charente">assistance administrative en Charente</Link>.
+                Le fonctionnement au quotidien est détaillé dans l’article{" "}
+                <Link href="/blog/assistante-administrative-distance-comment-ca-marche">
+                  assistante administrative à distance&nbsp;: comment ça marche
+                </Link>
+                .
               </p>
             </section>
           </div>

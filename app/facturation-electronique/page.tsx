@@ -460,8 +460,8 @@ export default function FacturationElectroniquePage() {
             </li>
           </ul>
           <p className="transition-line">
-            En Charente, je me déplace chez vous. Ailleurs en France, nous travaillons à distance, avec des outils simples
-            et sécurisés. Lire d’autres <Link href="/cas-concrets">cas concrets de mes clients</Link>.
+            Partout en France, nous travaillons à distance avec des outils simples et sécurisés, et je
+            me déplace chez vous quand c’est possible. Lire d’autres <Link href="/cas-concrets">cas concrets de mes clients</Link>.
           </p>
           <p>
             Ce que je ne fais pas&nbsp;: je ne remplace pas votre expert-comptable, je le complète. Je ne fais pas de paie, je ne

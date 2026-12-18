@@ -1,6 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
 import Image from "next/image";
-import { CarteCharente } from "@/components/papeterie/carte-charente";
 import { Ephemeride } from "@/components/papeterie/ephemeride";
 import { Coche, FlecheMain, MetrePliant, Stylo, Tampon, Trombone } from "@/components/papeterie/objets";
 import { fr } from "@/lib/typo";
@@ -252,16 +251,6 @@ export function SceneEcheance() {
   );
 }
 
-/** Charente : la carte dépliée. */
-export function SceneCarte() {
-  return (
-    <Scene className="scene--carte">
-      <div className="scene__libre" style={{ "--x": 0, "--y": 2, "--r": "1.6deg", "--z": 1 } as CSSProperties}>
-        <CarteCharente />
-      </div>
-    </Scene>
-  );
-}
 
 const CLASSEURS = [
   { mot: "Devis", chemise: "kraft", hauteur: 100 },

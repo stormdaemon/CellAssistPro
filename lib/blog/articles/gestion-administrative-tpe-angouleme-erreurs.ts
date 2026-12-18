@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "La gestion administrative d'une TPE à Angoulême souffre souvent des mêmes défauts : des documents dispersés, des relances faites au hasard et un classement repoussé. Ces erreurs n'ont rien d'exceptionnel. Elles s'évitent avec un circuit simple, écrit et partagé, qui ne dépend pas de la mémoire d'une seule personne.",
-    "CelAssistPro se déplace à Angoulême, située à environ 18 km de Champagne-Vigny, où Céline Bardan est installée. Les formats proposés dans le département sont décrits sur la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente)."
+    "CelAssistPro se déplace à Angoulême, située à environ 18 km de Champagne-Vigny, où Céline Bardan est installée. Les formats proposés dans le département sont décrits sur la [page dédiée à l'assistance administrative en Charente](/assistante-administrative)."
   ],
   "sections": [
     {

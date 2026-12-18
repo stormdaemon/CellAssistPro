@@ -21,20 +21,20 @@ export function GET() {
 
 ## Faits clés
 
-- Fondatrice : ${SITE.founder}, entrepreneur individuel (${SITE.legalName}), SIREN ${SITE.siren}, basée à ${SITE.address.town} (${SITE.address.postalCode}, ${SITE.address.department}).
+- Fondatrice : ${SITE.founder}, entrepreneur individuel (${SITE.legalName}), SIREN ${SITE.siren}, basée à ${SITE.address.town} (${SITE.address.postalCode}).
 - Expérience : 30 ans d'administratif, d'organisation et de pré-comptabilité ; BTS Assistant de gestion PME-PMI ; formée à l'automatisation et à l'intelligence artificielle.
-- Expertise sectorielle : artisans et entreprises du BTP ; depuis 2017, elle tient l'administratif d'une entreprise du bâtiment en Charente.
-- Zone : déplacements dans toute la Charente (Angoulême, Cognac, Barbezieux-Saint-Hilaire, Jarnac…), à distance partout en France.
+- Expertise sectorielle : artisans et entreprises du BTP ; depuis 2017, elle tient l'administratif d'une entreprise du bâtiment.
+- Zone : partout en France, à distance, et sur place quand c'est possible.
 - Services : assistance administrative, secrétariat externalisé, gestion administrative des artisans du BTP, bras droit administratif et automatisation, accompagnement à la facturation électronique.
 - Ce qui n'est pas proposé : permanence téléphonique, paie, conseil juridique ou fiscal ; CelAssistPro complète l'expert-comptable sans le remplacer.
 - Tarifs : pas de grille publique ; devis personnalisé sous 48 h après un diagnostic gratuit de 15 minutes ; accompagnements sans engagement au-delà du préavis prévu au contrat.
-- Réseaux : adhérente CPME, membre de BNI Charente Grand Sud.
+- Réseaux : adhérente CPME, membre du réseau d'affaires BNI.
 
 ## Contact
 
 - [Réserver un diagnostic gratuit de 15 minutes](${SITE.calendlyUrl}): rendez-vous en ligne avec ${SITE.founder}, sans engagement.
 - [Formulaire de contact](${SITE.baseUrl}/contact): réponse sous 24 h ouvrées ; courriel ${SITE.email} ; téléphone ${SITE.phoneHref.replace("tel:", "")}.
-- [Fiche Google](${SITE.googleBusinessUrl}): ${SITE.name}, ${SITE.address.town}, Charente.
+- [Fiche Google](${SITE.googleBusinessUrl}): ${SITE.name}, ${SITE.address.town}.
 
 ## Pages principales
 
@@ -44,7 +44,6 @@ ${page("secretaire", "Secrétariat externalisé")}
 ${page("btp", "Artisans et BTP")}
 ${page("premium", "Bras droit et automatisation")}
 ${page("invoicing", "Facturation électronique 2026-2027")}
-${page("charente", "Assistante administrative en Charente")}
 ${page("offers", "Formules et tarifs")}
 ${page("about", "À propos de Céline Bardan")}
 ${page("cases", "Cas concrets")}

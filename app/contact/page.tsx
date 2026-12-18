@@ -33,8 +33,8 @@ export default function ContactPage() {
               <p>
                 Vous pouvez aussi remplir le formulaire de contact ou écrire à{" "}
                 <a href={`mailto:${SITE.email}`}>{SITE.email}</a>&nbsp;; la réponse arrive sous 24&nbsp;heures
-                ouvrées. CelAssistPro est basée à Champagne-Vigny, en Charente&nbsp;: Céline Bardan se déplace
-                dans tout le département et travaille à distance partout en France. Toutes les demandes
+                ouvrées. Céline Bardan travaille avec des entreprises partout en France, à distance, et se
+                déplace chez ses clients quand c’est possible. Toutes les demandes
                 sont possibles, d’une heure de formation à la délégation complète de la gestion
                 administrative.
               </p>
@@ -68,7 +68,7 @@ export default function ContactPage() {
               <li>
                 CelAssistPro · Céline Bardan EI
                 <br />
-                Champagne-Vigny (16250), Charente
+                Champagne-Vigny (16250)
               </li>
               <li>
                 <a data-contact="appel" data-emplacement="contact" href={SITE.phoneHref}>
@@ -80,14 +80,14 @@ export default function ContactPage() {
                   {SITE.email}
                 </a>
               </li>
-              <li>Zone&nbsp;: sur place en Charente, à distance partout en France</li>
+              <li>Zone&nbsp;: partout en France, à distance ou sur place</li>
               <li>
                 <a href={SITE.googleBusinessUrl}>Voir la fiche Google</a>
               </li>
             </ul>
             <Tampon className="cachet-16">
-              16
-              <small>Charente</small>
+              FR
+              <small>France</small>
             </Tampon>
           </article>
         </div>

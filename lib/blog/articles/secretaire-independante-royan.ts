@@ -16,7 +16,7 @@ export const article: BlogArticle = {
   },
   "intro": [
     "Une secrétaire indépendante peut tenir la gestion administrative d'une petite entreprise de Royan à distance, sans recrutement. CelAssistPro, l'activité de Céline Bardan installée à Champagne-Vigny (Charente), intervient à Royan à distance : aucune présence régulière n'est prévue sur le bassin, seulement une rencontre initiale si elle est utile.",
-    "Les interventions sur place se font en Charente. Pour comprendre ce qui change entre les deux formats, consultez la [page dédiée à l'assistance administrative en Charente](/assistante-administrative-charente)."
+    "Les interventions sur place se font en Charente. Pour comprendre ce qui change entre les deux formats, consultez la [page dédiée à l'assistance administrative en Charente](/assistante-administrative)."
   ],
   "sections": [
     {
